@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="night" x1="5" y1="4" x2="43" y2="45" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17152e"/>
+      <stop offset="1" stop-color="#080b18"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="7" y1="35" x2="40" y2="14" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7555ff"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="14" y1="34" x2="34" y2="13" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#e0d5ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#night)"/>
+  <path d="M7.5 29.7C13 12.4 29.7 7.3 40.5 15.2c-1.2 11.6-10.4 21.3-23 23.1" fill="none" stroke="url(#orbit)" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="m13.8 32.8 8.6-17.2 5.3 9.1 7-10.1" fill="none" stroke="url(#ribbon)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37.2 7.5v5.8m-2.9-2.9h5.8" fill="none" stroke="#c4b5fd" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
