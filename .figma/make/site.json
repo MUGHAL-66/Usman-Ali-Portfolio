@@ -1,8 +1,8 @@
 {
   "title": "Usman Ali — Full-Stack Developer, Shopify Expert & AI Engineer",
-  "description": "Showcase your skills and projects with a premium, modern portfolio website designed for software developers, highlighting expertise in full-stack development, Shopify, and AI.",
+  "description": "Explore Usman Ali’s projects in full-stack development, Shopify and AI. See live demos and source code, discuss a project or get in touch about a role.",
   "robots": {
-    "index": false
+    "index": true
   },
   "accessibility": {
     "addBypassLinks": false,

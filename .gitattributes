@@ -150,3 +150,8 @@
 src/assets/U.png -filter -diff -merge
 src/assets/U1.png -filter -diff -merge
 src/assets/usman.png -filter -diff -merge
+
+# Optimized site media must be available on deployments without Git LFS.
+src/assets/**/*.webp -filter -diff -merge
+src/assets/*.webp -filter -diff -merge
+public/assets/ua-96.png -filter -diff -merge
